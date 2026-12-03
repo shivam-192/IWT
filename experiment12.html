@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            color: #333;
+        }
+
+        /* Element Selector */
+        h1 {
+            color: white;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 70%;
+            border: 1px solid gray;
+        }
+
+        /* ID Selector */
+        #student {
+            background-color: lightblue;
+            padding: 15px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 18px;
+            color: darkgreen;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: red;
+        }
+
+        #student p {
+            color: navy;
+        }
+
+        /* Inheritance */
+        section {
+            font-family: Georgia, serif;
+        }
+
+        header {
+            background-color: navy;
+            padding: 20px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Profile</h1>
+    </header>
+
+    <main>
+
+        <section class="profile" id="student">
+
+            <h2>Personal Information</h2>
+
+            <p>Name:  ABC </p>
+            <p>Course: B.Tech CSE</p>
+            <p>Semester: 1</p>
+
+        </section>
+
+        <section class="profile">
+
+            <h2>Contact Information</h2>
+
+            <form>
+                <label for="email">Email:</label>
+                <br>
+
+                <input type="text"
+                       id="email"
+                       placeholder="Enter your email">
+
+                <br><br>
+
+                <button type="button">
+                    Submit
+                </button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Chitkara University | 2026</p>
+    </footer>
+
+</body>
+</html>

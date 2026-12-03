@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>College Library Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+
+        header {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        a:focus, button:focus, input:focus {
+            outline: 3px solid orange;
+        }
+
+        main {
+            margin: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 150px;
+            height: auto;
+        }
+
+        input {
+            padding: 8px;
+            margin: 10px 0;
+            width: 90%;
+        }
+
+        button {
+            background-color: darkgreen;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result {
+            color: green;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University Library</h1>
+        <p>Your Gateway to Knowledge</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#search">Search Books</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to Our Library</h2>
+
+            <img src="library.jpg"
+                 alt="Books arranged on library shelves">
+
+            <p>
+                Our college library provides books,
+                journals and study materials for students.
+            </p>
+        </section>
+
+        <section id="books">
+            <h2>Available Books</h2>
+
+            <ul>
+                <li>Programming in C</li>
+                <li>Data Structures</li>
+                <li>Computer Networks</li>
+                <li>Web Development</li>
+            </ul>
+
+            <button type="button" onclick="showBooks()">
+                View Book Information
+            </button>
+
+            <p id="bookMessage" aria-live="polite"></p>
+        </section>
+
+        <section id="search">
+            <h2>Search for a Book</h2>
+
+            <form onsubmit="searchBook(event)">
+
+                <label for="bookName">
+                    Enter Book Name:
+                </label>
+
+                <br>
+
+                <input type="text"
+                       id="bookName"
+                       name="bookName"
+                       placeholder="Enter book name"
+                       required>
+
+                <br>
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+            <p id="result" aria-live="polite"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Library Contact</h2>
+
+            <p>Opening Hours: 9 AM to 5 PM</p>
+            <p>Email: library@example.com</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>ABC College Library | 2026</p>
+    </footer>
+
+    <script>
+        function showBooks() {
+            document.getElementById("bookMessage").textContent =
+                "The library has books available for all students.";
+        }
+
+        function searchBook(event) {
+            event.preventDefault();
+
+            let book = document.getElementById("bookName").value;
+
+            document.getElementById("result").textContent =
+                "You searched for: " + book;
+        }
+    </script>
+
+</body>
+</html>

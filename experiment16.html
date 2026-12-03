@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College News</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #24558a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        /* Pseudo-class */
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        .news-container {
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border-left: 5px solid #24558a;
+        }
+
+        /* Pseudo-element */
+        .news-card h2::before {
+            content: "★ ";
+            color: #e09b00;
+        }
+
+        /* Pseudo-element */
+        .news-card p::after {
+            content: " — Read more";
+            color: #24558a;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class */
+        .news-card:nth-child(even) {
+            background-color: #e8f1fa;
+        }
+
+        button {
+            background-color: #24558a;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: #17365d;
+        }
+
+        button:active {
+            background-color: #0d223b;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College News</h1>
+        <p>Latest updates from our campus</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Events</a>
+        <a href="#">Departments</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main class="news-container">
+
+        <article class="news-card">
+            <h2>Annual Sports Day</h2>
+            <p>Our college will organize its annual sports day next week.</p>
+            <button>View Details</button>
+        </article>
+
+        <article class="news-card">
+            <h2>Technical Workshop</h2>
+            <p>A workshop on web development will be held in the computer lab.</p>
+            <button>View Details</button>
+        </article>
+
+        <article class="news-card">
+            <h2>Cultural Fest</h2>
+            <p>Students can register for the upcoming cultural fest.</p>
+            <button>View Details</button>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 College News</p>
+    </footer>
+
+</body>
+</html>

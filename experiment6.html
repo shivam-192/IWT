@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        h1{
+            color:blue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 >Student Registration Form</h1>
+    
+
+    <form>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name">
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="text" id="email" name="email">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone">
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <label>Hobbies:</label>
+
+        <input type="checkbox" id="reading" name="hobbies" value="Reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="sports" name="hobbies" value="Sports">
+        <label for="sports">Sports</label>
+
+        <input type="checkbox" id="coding" name="hobbies" value="Coding">
+        <label for="coding">Coding</label>
+
+        <br><br>
+
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course">
+            <option value="">-- Select Course --</option>
+            <option value="CSE">Computer Science Engineering</option>
+            <option value="IT">Information Technology</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="ECE">Electronics and Communication</option>
+        </select>
+
+        <br><br>
+
+        <label for="address">Address:</label>
+        <br>
+
+        <textarea id="address" name="address" rows="4" cols="40"></textarea>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>

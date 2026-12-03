@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 8px;
+            border: none;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Welcome to Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <section id="home">
+        <h2>Student Details</h2>
+
+        <p>Name: ABC</p>
+        <p>Course: B.Tech CSE</p>
+        <p>Semester: 1</p>
+    </section>
+
+    <section id="courses">
+        <h2>My Courses</h2>
+
+        <ul>
+            <li>Programming in C</li>
+            <li>Mathematics</li>
+            <li>Internet and Web Technology</li>
+        </ul>
+
+        <button onclick="showMessage()">
+            View Courses
+        </button>
+
+        <p id="message"></p>
+    </section>
+
+    <section id="feedback">
+        <h2>Student Feedback</h2>
+
+        <form onsubmit="submitFeedback(event)">
+
+            <label>Enter Your Name:</label>
+            <input type="text" id="name" required>
+
+            <br><br>
+
+            <label>Enter Feedback:</label>
+            <textarea id="feedbackText" required></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <footer>
+        <p>Chitkara University | 2026</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "You are enrolled in 3 courses.";
+        }
+
+        function submitFeedback(event) {
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            document.getElementById("result").innerHTML =
+                "Thank you " + name + " for your feedback!";
+        }
+    </script>
+
+</body>
+</html>

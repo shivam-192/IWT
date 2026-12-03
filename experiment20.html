@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #222;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #24558a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        .course-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .course {
+            flex: 1 1 200px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .course h3 {
+            color: #24558a;
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara university</h1>
+        <p>Learn, Grow, and Succeed</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to Chitkara university</h2>
+            <p>
+                Chitkara university provides students with quality education
+                and opportunities to develop their skills.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+
+            <div class="course-list">
+                <article class="course">
+                    <h3>Computer Science</h3>
+                    <p>Learn programming, databases, and web development.</p>
+                </article>
+
+                <article class="course">
+                    <h3>Information Technology</h3>
+                    <p>Study networking, software, and information systems.</p>
+                </article>
+
+                <article class="course">
+                    <h3>Mathematics</h3>
+                    <p>Build problem-solving and analytical skills.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@chitkarauniversity.example</p>
+            <p>Phone: 777-777-7777</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 chitkara university</p>
+    </footer>
+
+</body>
+</html>
